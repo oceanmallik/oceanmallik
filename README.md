@@ -57,6 +57,7 @@
       </p>
       <p>Free and open-source note-sharing platform for Daffodil International University (DIU) students via a React Native mobile app and website.</p>
       <p align="center">
+        <img src="https://img.shields.io/badge/Supabase-black?style=flat&logo=Supabase&logoColor=black&labelColor=white" alt="Supabase" />
         <img src="https://img.shields.io/badge/React-Native-black?style=flat&logo=react&logoColor=black&labelColor=white" alt="React Native" />
         <img src="https://img.shields.io/badge/JavaScript-black?style=flat&logo=javascript&logoColor=black&labelColor=white" alt="JS" />
         <img src="https://img.shields.io/badge/TypeScript-black?style=flat&logo=typescript&logoColor=black&labelColor=white" alt="TS" />
@@ -67,9 +68,8 @@
       <p align="center">
         <a href="https://play.google.com/store/apps/details?id=com.oceanmallik.diunote"><img src="https://img.shields.io/badge/Get_it_on-Google_Play-red?logo=google-play&logoColor=white&style=for-the-badge" alt="Google Play" /></a>
         <a href="https://diunotesbuddy.live/"><img src="https://img.shields.io/badge/%F0%9F%9A%80Live%20Website-DIUNOTESBUDDY.LIVE-black?style=for-the-badge&labelColor=red" alt="Live Website" /></a><br/>
-        <a href="https://github.com/oceanmallik/DIUNotesBuddyApp"><img src="https://img.shields.io/badge/-%2FApp-black?style=for-the-badge&logo=github&logoColor=black&labelColor=14FF82" alt="App Repo" /></a>
-        <a href="https://github.com/AxiomVessel/DIUNotesBuddyWeb"><img src="https://img.shields.io/badge/-%2FWeb-black?style=for-the-badge&logo=github&logoColor=black&labelColor=14FF82" alt="Web Repo" /></a>
-        <a href="https://github.com/oceanmallik/DIUNotesBuddyDATABASE"><img src="https://img.shields.io/badge/-%2FDatabase-black?style=for-the-badge&logo=github&logoColor=black&labelColor=14FF82" alt="DB Repo" /></a>
+        <a href="https://github.com/oceanmallik/DIUNoteApp"><img src="https://img.shields.io/badge/-%2FApp-black?style=for-the-badge&logo=github&logoColor=black&labelColor=14FF82" alt="App Repo" /></a>
+        <a href="https://github.com/oceanmallik/DIUNoteWeb"><img src="https://img.shields.io/badge/-%2FWeb-black?style=for-the-badge&logo=github&logoColor=black&labelColor=14FF82" alt="Web Repo" /></a>
       </p>
     </td>
   </tr>
